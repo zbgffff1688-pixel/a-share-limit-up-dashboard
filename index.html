@@ -1,14 +1,169 @@
-📈 A股昨日涨停盯盘看板
-昨日涨停 · 今日竞价 · 开盘监控
-数据说明
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A股昨日涨停盯盘看板</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101827;color:#edf2f7;font-family:Arial,"Microsoft YaHei",sans-serif}
+header{padding:20px 14px;background:#182438}
+h2{margin:0 0 8px;color:#ffcc66}
+.sub{font-size:12px;color:#9eafc5}
+main{padding:14px}
+.notice{background:#26364c;padding:12px;border-radius:9px;font-size:13px;line-height:1.7;color:#ffd98a}
+.summary{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.card{background:#1b2a40;padding:13px;border-radius:9px}
+.card small{color:#aab8ca}
+.card strong{display:block;font-size:20px;margin-top:7px}
+h3{font-size:16px;margin:20px 0 10px}
+.tablewrap{overflow-x:auto;background:#1b2a40;border-radius:9px}
+table{border-collapse:collapse;min-width:850px;width:100%;font-size:12px}
+th,td{padding:12px 9px;text-align:center;border-bottom:1px solid #34445a;white-space:nowrap}
+th{color:#aebed1;background:#24354c}
+.empty{padding:24px;text-align:center;color:#aebed1;line-height:1.8}
+.red{color:#ff6565}
+.green{color:#36d6a0}
+footer{font-size:12px;color:#8495aa;padding:20px 5px;line-height:1.7}
+</style>
+</head>
+<body>
+<header>
+<h2>📈 A股昨日涨停盯盘看板</h2>
+<div class="sub">昨日涨停 · 今日竞价 · 开盘监控</div>
+</header>
+<main>
+<div class="notice">
+<strong>数据说明</strong><br>
 当前为看板页面初始版本，尚未接入真实行情接口。下方不展示虚构行情数字。完成部署后，还需要配置可靠的数据服务，才能显示真实竞价和开盘数据。
-昨日涨停家数
-等待数据接入
-今日竞价金额
-等待数据接入
-竞价换手率
-等待数据接入
-竞价量比
+</div>
+<div class="summary">
+<div class="card"><small>昨日涨停家数</small><strong>等待数据接入</strong></div>
+<div class="card"><small>今日竞价金额</small><strong>等待数据接入</strong></div>
+<div class="card"><small>竞价换手率</small><strong>等待数据接入</strong></div>
+<div class="card"><small>竞价量比</small><strong>等待数据接入</strong></div>
+</div>
+<h3>昨日涨停股票列表</h3>
+<div class="tablewrap">
+<table>
+<thead>
+<tr>
+<th>股票代码</th>
+<th>股票名称</th>
+<th>昨日涨停</th>
+<th>竞价金额</th>
+<th>竞价换手率</th>
+<th>竞价量比</th>
+<th>开盘昨比</th>
+<th>今日涨跌幅</th>
+<th>成交额</th>
+</tr>
+</thead>
+<tbody>
+<tr><td colspan="9" class="empty">等待接入真实行情数据</td></tr>
+</tbody>
+</table>
+</div>
+<footer>
+提示：竞价数据需要交易所或行情服务商提供。请勿将演示页面当作实时交易依据。
+</footer>
+</main>
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A股昨日涨停实时盯盘看板</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b1220;color:#edf3fb;font-family:Arial,"Microsoft YaHei",sans-serif}
+header{padding:22px 16px;background:#172b47}
+h1{font-size:22px;margin:0 0 8px}
+small,.muted{color:#a5b4c8}
+main{padding:16px;max-width:1100px;margin:auto}
+.notice{padding:13px;background:#382d17;border:1px solid #80652b;border-radius:10px;color:#ffe1a0;margin-bottom:16px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.card{background:#172438;border:1px solid #2b3c53;border-radius:12px;padding:15px}
+.card span{display:block;color:#a5b4c8;font-size:13px}
+.card strong{display:block;margin-top:10px;font-size:17px}
+h2{font-size:18px;margin-top:25px}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+input,select{padding:12px;border-radius:8px;border:1px solid #34465e;background:#172438;color:white;min-width:0}
+input{flex:1}
+.tablebox{overflow-x:auto;background:#172438;border-radius:10px}
+table{width:100%;min-width:900px;border-collapse:collapse}
+th,td{padding:13px 10px;border-bottom:1px solid #34465e;text-align:left;font-size:13px}
+th{color:#a5b4c8}
+.empty{text-align:center;padding:35px 12px;color:#a5b4c8}
+footer{font-size:12px;color:#91a1b7;margin-top:18px}
+@media(min-width:650px){.cards{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body>
+<header>
+<h1>📈 A股昨日涨停盯盘看板</h1>
+<small>昨日涨停 · 今日竞价 · 开盘监控</small>
+</header>
+<main>
+<div class="notice">
+行情状态：尚未连接真实行情接口。当前不展示虚构数据。
+</div>
+<div class="cards">
+<div class="card"><span>昨日涨停家数</span><strong>等待真实数据</strong></div>
+<div class="card"><span>今日竞价金额</span><strong>等待真实数据</strong></div>
+<div class="card"><span>竞价换手率</span><strong>等待真实数据</strong></div>
+<div class="card"><span>竞价量比</span><strong>等待真实数据</strong></div>
+</div>
+<h2>昨日涨停股票列表</h2>
+<div class="controls">
+<input id="search" placeholder="搜索股票代码或名称">
+<select id="sort">
+<option value="">默认排序</option>
+<option value="amount">竞价金额</option>
+<option value="turnover">竞价换手率</option>
+<option value="ratio">竞价量比</option>
+<option value="open">开盘昨比</option>
+</select>
+</div>
+<div class="tablebox">
+<table>
+<thead>
+<tr>
+<th>股票代码</th><th>股票名称</th>
+<th>昨日涨停</th><th>竞价金额</th>
+<th>竞价换手率</th><th>竞价量比</th>
+<th>开盘昨比</th><th>今日涨跌幅</th><th>成交额</th>
+</tr>
+</thead>
+<tbody id="stocks">
+<tr><td colspan="9" class="empty">等待接入真实行情数据</td></tr>
+</tbody>
+</table>
+</div>
+<footer>
+说明：真实竞价和开盘数据需要行情服务商接口支持。接入前请勿作为交易依据。
+</footer>
+</main>
+<script>
+const search=document.getElementById('search');
+const sort=document.getElementById('sort');
+search.addEventListener('input',()=>{
+ document.getElementById('stocks').innerHTML=
+ '<tr><td colspan="9" class="empty">当前没有接入股票数据，无法搜索真实股票。</td></tr>';
+});
+sort.addEventListener('change',()=>{
+ document.getElementById('stocks').innerHTML=
+ '<tr><td colspan="9" class="empty">接入真实行情后即可按指标排序。</td></tr>';
+});
+</script>
+</body>
+</html>
+
 等待数据接入
 昨日涨停股票列表
 股票代码	股票名称	昨日涨停	竞价金额	竞价换手率	竞价量比	开盘昨比	今日涨跌幅	成交额
